@@ -5,8 +5,7 @@ require(tidyverse)
 require(DT)
 require(leaflet)
 require(dygraphs)
-install.packages("rsconnect")
-
+require(rsconnect)
 
 #leaflet pour incorporer des données spatiales
 
